@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>🍂 Autumn edition</b> &nbsp;·&nbsp; 🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧 97% &nbsp;·&nbsp; 3 days until ❄️ Winter
+  <b>🍂 Autumn edition</b> &nbsp;·&nbsp; 🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧 98% &nbsp;·&nbsp; 2 days until ❄️ Winter
 </p>
 
 <img src="assets/autumn/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-📈 The S&P 500 index in its 500-company form was introduced in 1957.
+🔐 AES is the Rijndael cipher by Joan Daemen and Vincent Rijmen, standardised by NIST in 2001.
 
 <img src="assets/autumn/divider.svg" width="100%" alt="">
 
