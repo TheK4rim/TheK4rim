@@ -5,44 +5,44 @@
 -->
 
 <p align="center">
-  <img src="assets/autumn/banner.svg" width="100%" alt="Hi, I’m K4rim. I love cryptocurrencies, stocks, cryptography and AI. Autumn edition.">
+  <img src="assets/winter/banner.svg" width="100%" alt="Hi, I’m K4rim. I love cryptocurrencies, stocks, cryptography and AI. Winter edition.">
 </p>
 
 <p align="center">
-  <b>🍂 Autumn edition</b> &nbsp;·&nbsp; 🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧 99% &nbsp;·&nbsp; 1 day until ❄️ Winter
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 0% &nbsp;·&nbsp; 90 days until 🌸 Spring
 </p>
 
-<img src="assets/autumn/divider.svg" width="100%" alt="">
+<img src="assets/winter/divider.svg" width="100%" alt="">
 
-## 🍂 About me
+## ❄️ About me
 
 Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** and **AI**: pretty much anything where math, money and machines meet. I like to understand things from the ground up, so I enjoy building them from scratch.
 
-> 🍂 Autumn mode: harvesting ideas and rebalancing.
+> ❄️ Winter mode: long nights, hot tea and whitepapers.
 
 ## 🧭 What I’m into
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/autumn/crypto.svg" width="72" alt=""><br>
+      <img src="assets/winter/crypto.svg" width="72" alt=""><br>
       <b>Cryptocurrencies</b><br>
       <sub>Blockchains, tokenomics and the technology behind them</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/autumn/stocks.svg" width="72" alt=""><br>
+      <img src="assets/winter/stocks.svg" width="72" alt=""><br>
       <b>Stocks</b><br>
       <sub>Markets, charts and company fundamentals</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/autumn/cryptography.svg" width="72" alt=""><br>
+      <img src="assets/winter/cryptography.svg" width="72" alt=""><br>
       <b>Cryptography</b><br>
       <sub>Hash functions, ciphers and building primitives from scratch</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/autumn/ai.svg" width="72" alt=""><br>
+      <img src="assets/winter/ai.svg" width="72" alt=""><br>
       <b>AI</b><br>
       <sub>Machine learning, language models and what comes next</sub>
     </td>
@@ -57,12 +57,12 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🤖 IBM’s Deep Blue beat world chess champion Garry Kasparov in a six-game match in 1997.
+📈 The Amsterdam exchange, founded in the early 1600s to trade shares of the Dutch East India Company, is often called the first modern stock exchange.
 
-<img src="assets/autumn/divider.svg" width="100%" alt="">
+<img src="assets/winter/divider.svg" width="100%" alt="">
 
 <p align="center">
   <b>This profile changes with the seasons.</b><br>
-  <a href="seasons/winter.md">❄️ Winter</a> &nbsp;·&nbsp; <a href="seasons/spring.md">🌸 Spring</a> &nbsp;·&nbsp; <a href="seasons/summer.md">☀️ Summer</a> &nbsp;·&nbsp; <b>🍂 Autumn</b><br>
+  <b>❄️ Winter</b> &nbsp;·&nbsp; <a href="seasons/spring.md">🌸 Spring</a> &nbsp;·&nbsp; <a href="seasons/summer.md">☀️ Summer</a> &nbsp;·&nbsp; <a href="seasons/autumn.md">🍂 Autumn</a><br>
   <sub>Updated every day by a GitHub Action. The season switches on 1 March, 1 June, 1 September and 1 December (UTC).</sub>
 </p>
