@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 0% &nbsp;·&nbsp; 90 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 1% &nbsp;·&nbsp; 89 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-📈 The Amsterdam exchange, founded in the early 1600s to trade shares of the Dutch East India Company, is often called the first modern stock exchange.
+🔐 A 256-bit elliptic-curve key offers about the same security as a 3072-bit RSA key.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
