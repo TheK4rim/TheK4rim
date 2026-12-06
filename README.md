@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 4% &nbsp;·&nbsp; 86 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 6% &nbsp;·&nbsp; 85 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🔐 Keccak, the permutation behind SHA-3, has a 1600-bit state made of 25 lanes of 64 bits.
+🪙 Bitcoin’s whitepaper was published on 31 October 2008, and its genesis block was mined on 3 January 2009.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
