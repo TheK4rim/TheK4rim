@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 6% &nbsp;·&nbsp; 85 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 7% &nbsp;·&nbsp; 84 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🪙 Bitcoin’s whitepaper was published on 31 October 2008, and its genesis block was mined on 3 January 2009.
+📈 The New York Stock Exchange traces its origins to the Buttonwood Agreement, signed in 1792.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
