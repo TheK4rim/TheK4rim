@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 10% &nbsp;·&nbsp; 81 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 11% &nbsp;·&nbsp; 80 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🪙 Bitcoin’s supply is capped at 21 million coins, and each coin divides into 100 million satoshis.
+📈 The rule of 72: divide 72 by the yearly return in percent to estimate how many years it takes money to double.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
