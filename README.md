@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 11% &nbsp;·&nbsp; 80 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 12% &nbsp;·&nbsp; 79 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-📈 The rule of 72: divide 72 by the yearly return in percent to estimate how many years it takes money to double.
+🔐 RSA, one of the first practical public-key cryptosystems, was published in 1977 by Rivest, Shamir and Adleman.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
