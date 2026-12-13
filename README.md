@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 12% &nbsp;·&nbsp; 79 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 13% &nbsp;·&nbsp; 78 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🔐 RSA, one of the first practical public-key cryptosystems, was published in 1977 by Rivest, Shamir and Adleman.
+🤖 The term “artificial intelligence” comes from the 1955 proposal for the 1956 Dartmouth summer workshop.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
