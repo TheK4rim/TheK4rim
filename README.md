@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 13% &nbsp;·&nbsp; 78 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ 14% &nbsp;·&nbsp; 77 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🤖 The term “artificial intelligence” comes from the 1955 proposal for the 1956 Dartmouth summer workshop.
+🪙 Ethereum switched from proof-of-work to proof-of-stake in September 2022, an upgrade known as “The Merge”.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
