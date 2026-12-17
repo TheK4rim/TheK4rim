@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜ 17% &nbsp;·&nbsp; 75 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜ 18% &nbsp;·&nbsp; 74 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🔐 Diffie and Hellman introduced public-key key exchange in their 1976 paper “New Directions in Cryptography”.
+🤖 The transformer architecture behind today’s language models was introduced in the 2017 paper “Attention Is All You Need”.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
