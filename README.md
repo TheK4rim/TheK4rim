@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜ 19% &nbsp;·&nbsp; 73 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜ 20% &nbsp;·&nbsp; 72 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🪙 Bitcoin miners hash block headers with SHA-256, applied twice, until the result falls below a target.
+📈 The S&P 500 index in its 500-company form was introduced in 1957.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
