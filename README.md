@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜ 21% &nbsp;·&nbsp; 71 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜ 22% &nbsp;·&nbsp; 70 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🔐 AES is the Rijndael cipher by Joan Daemen and Vincent Rijmen, standardised by NIST in 2001.
+🤖 IBM’s Deep Blue beat world chess champion Garry Kasparov in a six-game match in 1997.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
