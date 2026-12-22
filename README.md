@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜ 22% &nbsp;·&nbsp; 70 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜ 23% &nbsp;·&nbsp; 69 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🤖 IBM’s Deep Blue beat world chess champion Garry Kasparov in a six-game match in 1997.
+📈 The Amsterdam exchange, founded in the early 1600s to trade shares of the Dutch East India Company, is often called the first modern stock exchange.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
