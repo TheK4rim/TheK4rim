@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦🟦⬜⬜⬜⬜⬜⬜⬜ 26% &nbsp;·&nbsp; 67 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦🟦⬜⬜⬜⬜⬜⬜⬜ 27% &nbsp;·&nbsp; 66 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🤖 DeepMind’s AlphaGo beat Go champion Lee Sedol 4–1 in 2016.
+🔐 Claude Shannon proved in 1949 that the one-time pad achieves perfect secrecy.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
