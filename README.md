@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦🟦⬜⬜⬜⬜⬜⬜⬜ 27% &nbsp;·&nbsp; 66 days until 🌸 Spring
+  <b>❄️ Winter edition</b> &nbsp;·&nbsp; 🟦🟦🟦⬜⬜⬜⬜⬜⬜⬜ 28% &nbsp;·&nbsp; 65 days until 🌸 Spring
 </p>
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ Hi, I’m **K4rim**! I love **cryptocurrencies**, **stocks**, **cryptography** a
 
 ## 💡 Fact of the day
 
-🔐 Claude Shannon proved in 1949 that the one-time pad achieves perfect secrecy.
+🔐 Keccak, the permutation behind SHA-3, has a 1600-bit state made of 25 lanes of 64 bits.
 
 <img src="assets/winter/divider.svg" width="100%" alt="">
 
